@@ -1,4 +1,6 @@
-Here, we describe the backbone of our database engine, the **hash-table** itself. The hash-table takes in a value provided by the user (a string for example) and applies the **hash function** on it to get an index in the table.
+Here, we describe the backbone of our database engine, the **hash-table** itself.
+
+The hash-table takes in a value provided by the user (a string for example) and applies the **hash function** on it to get an index in the table.
 Every element of the table would be a **struct** containing  the value entered by the user and all other information related to that value. It will also contain a pointer to the next element in the same index for the purpose **chaining**, in case of **collisions**.
 
 (**Chaining** is the process of making a linked list at each hash-table element since the hash function may map multiple values to the same index. The idea is to have a hash functions in which these linked lists are of minimal size, i.e, minimal collisions.) 
