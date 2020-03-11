@@ -12,3 +12,7 @@ The main **functionality** of our hash-table is the following :
 * **Delete** : This function is used to delete the data related to a particular value in the hash table.
 
 These 3 functions comprise of the main functionality of the key value store. It is a very simple model as the main goal here is to increase it's efficiency and speed rather than the ease of use.
+
+Proper selection of a hash function is of high importance. For now, the hash function just calculates the sum of the ASCII values of the key. This sum modulus (size of the hash table) gives the index of the element. 
+
+Further iterations of IceDB will consist of better hash functions so as to maximize efficiency.
